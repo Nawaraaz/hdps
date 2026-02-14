@@ -1,0 +1,331 @@
+{
+  "dataset": "framingham",
+  "errors": [],
+  "warnings": [],
+  "info": {
+    "feature_columns": [
+      "male",
+      "age",
+      "education",
+      "currentSmoker",
+      "cigsPerDay",
+      "BPMeds",
+      "prevalentStroke",
+      "prevalentHyp",
+      "diabetes",
+      "totChol",
+      "sysBP",
+      "diaBP",
+      "BMI",
+      "heartRate",
+      "glucose"
+    ],
+    "n_features": 15,
+    "model_file": "models/framingham_best_model.pkl",
+    "model_type": "LogisticRegression",
+    "has_predict_proba": true,
+    "has_feature_importances_": false,
+    "n_features_in_": 15,
+    "feature_names_in_": null,
+    "scaler_mean_shape": [
+      15
+    ],
+    "scaler_scale_shape": [
+      15
+    ],
+    "scaler_var_shape": [
+      15
+    ],
+    "metadata": {
+      "dataset_name": "framingham",
+      "model_name": "Logistic Regression",
+      "model_type": "LogisticRegression",
+      "metrics": {
+        "model_name": "Logistic Regression",
+        "accuracy": 0.6591981132075472,
+        "precision": 0.24522292993630573,
+        "recall": 0.5968992248062015,
+        "f1_score": 0.3476297968397291,
+        "roc_auc": 0.6985800692175826
+      },
+      "best_params": {
+        "C": 0.01,
+        "penalty": "l2",
+        "solver": "liblinear"
+      }
+    },
+    "data_file": "data/framingham.csv",
+    "data_shape": [
+      4240,
+      16
+    ],
+    "data_sample_head": [
+      {
+        "male": 1,
+        "age": 39,
+        "education": 4.0,
+        "currentSmoker": 0,
+        "cigsPerDay": 0.0,
+        "BPMeds": 0.0,
+        "prevalentStroke": 0,
+        "prevalentHyp": 0,
+        "diabetes": 0,
+        "totChol": 195.0,
+        "sysBP": 106.0,
+        "diaBP": 70.0,
+        "BMI": 26.97,
+        "heartRate": 80.0,
+        "glucose": 77.0
+      },
+      {
+        "male": 0,
+        "age": 46,
+        "education": 2.0,
+        "currentSmoker": 0,
+        "cigsPerDay": 0.0,
+        "BPMeds": 0.0,
+        "prevalentStroke": 0,
+        "prevalentHyp": 0,
+        "diabetes": 0,
+        "totChol": 250.0,
+        "sysBP": 121.0,
+        "diaBP": 81.0,
+        "BMI": 28.73,
+        "heartRate": 95.0,
+        "glucose": 76.0
+      },
+      {
+        "male": 1,
+        "age": 48,
+        "education": 1.0,
+        "currentSmoker": 1,
+        "cigsPerDay": 20.0,
+        "BPMeds": 0.0,
+        "prevalentStroke": 0,
+        "prevalentHyp": 0,
+        "diabetes": 0,
+        "totChol": 245.0,
+        "sysBP": 127.5,
+        "diaBP": 80.0,
+        "BMI": 25.34,
+        "heartRate": 75.0,
+        "glucose": 70.0
+      }
+    ],
+    "dummy_input": {
+      "male": 0.42865566037735847,
+      "age": 49.66391509433962,
+      "education": 1.9831957547169812,
+      "currentSmoker": 0.49204009433962265,
+      "cigsPerDay": 8.935436320754716,
+      "BPMeds": 0.02830188679245283,
+      "prevalentStroke": 0.006485849056603774,
+      "prevalentHyp": 0.310436320754717,
+      "diabetes": 0.025943396226415096,
+      "totChol": 236.20283018867926,
+      "sysBP": 132.0007370283019,
+      "diaBP": 82.73747051886792,
+      "BMI": 25.73396963443396,
+      "heartRate": 75.76665683962264,
+      "glucose": 79.4296875
+    },
+    "applied_scaler_to_dummy": true,
+    "dummy_prediction": {
+      "pred": [
+        0
+      ],
+      "proba": [
+        [
+          0.5642406069523193,
+          0.43575939304768074
+        ]
+      ]
+    },
+    "shap_present": true,
+    "shap_background_shape": [
+      100,
+      15
+    ],
+    "used_custom_modelexplainer": true,
+    "shap_values_shape": [
+      1,
+      15
+    ],
+    "ui_suggestions": [
+      {
+        "feature": "male",
+        "is_categorical": true,
+        "example_values": [
+          0.0,
+          1.0
+        ],
+        "range": {
+          "min": 0.0,
+          "max": 1.0,
+          "median": 0.0
+        }
+      },
+      {
+        "feature": "age",
+        "is_categorical": false,
+        "example_values": null,
+        "range": {
+          "min": 35.0,
+          "max": 67.0,
+          "median": 48.5
+        }
+      },
+      {
+        "feature": "education",
+        "is_categorical": true,
+        "example_values": [
+          1.0,
+          1.9831957547169812,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "range": {
+          "min": 1.0,
+          "max": 4.0,
+          "median": 2.0
+        }
+      },
+      {
+        "feature": "currentSmoker",
+        "is_categorical": true,
+        "example_values": [
+          0.0,
+          1.0
+        ],
+        "range": {
+          "min": 0.0,
+          "max": 1.0,
+          "median": 0.5
+        }
+      },
+      {
+        "feature": "cigsPerDay",
+        "is_categorical": false,
+        "example_values": null,
+        "range": {
+          "min": 0.0,
+          "max": 43.0,
+          "median": 0.5
+        }
+      },
+      {
+        "feature": "BPMeds",
+        "is_categorical": true,
+        "example_values": [
+          0.0,
+          0.02830188679245283,
+          1.0
+        ],
+        "range": {
+          "min": 0.0,
+          "max": 1.0,
+          "median": 0.0
+        }
+      },
+      {
+        "feature": "prevalentStroke",
+        "is_categorical": true,
+        "example_values": [
+          0.0
+        ],
+        "range": {
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0
+        }
+      },
+      {
+        "feature": "prevalentHyp",
+        "is_categorical": true,
+        "example_values": [
+          0.0,
+          1.0
+        ],
+        "range": {
+          "min": 0.0,
+          "max": 1.0,
+          "median": 0.0
+        }
+      },
+      {
+        "feature": "diabetes",
+        "is_categorical": true,
+        "example_values": [
+          0.0,
+          1.0
+        ],
+        "range": {
+          "min": 0.0,
+          "max": 1.0,
+          "median": 0.0
+        }
+      },
+      {
+        "feature": "totChol",
+        "is_categorical": false,
+        "example_values": null,
+        "range": {
+          "min": 150.0,
+          "max": 464.0,
+          "median": 236.20283018867926
+        }
+      },
+      {
+        "feature": "sysBP",
+        "is_categorical": false,
+        "example_values": null,
+        "range": {
+          "min": 96.0,
+          "max": 212.0,
+          "median": 130.0
+        }
+      },
+      {
+        "feature": "diaBP",
+        "is_categorical": false,
+        "example_values": null,
+        "range": {
+          "min": 60.0,
+          "max": 124.5,
+          "median": 81.0
+        }
+      },
+      {
+        "feature": "BMI",
+        "is_categorical": false,
+        "example_values": null,
+        "range": {
+          "min": 16.75,
+          "max": 45.8,
+          "median": 25.69198481721698
+        }
+      },
+      {
+        "feature": "heartRate",
+        "is_categorical": false,
+        "example_values": null,
+        "range": {
+          "min": 50.0,
+          "max": 110.0,
+          "median": 75.0
+        }
+      },
+      {
+        "feature": "glucose",
+        "is_categorical": false,
+        "example_values": null,
+        "range": {
+          "min": 45.0,
+          "max": 225.0,
+          "median": 78.0
+        }
+      }
+    ]
+  }
+}

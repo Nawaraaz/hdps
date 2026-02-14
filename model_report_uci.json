@@ -1,0 +1,321 @@
+{
+  "dataset": "uci",
+  "errors": [],
+  "warnings": [],
+  "info": {
+    "feature_columns": [
+      "age",
+      "sex",
+      "chest_pain_type",
+      "resting_blood_pressure",
+      "cholestoral",
+      "fasting_blood_sugar",
+      "rest_ecg",
+      "Max_heart_rate",
+      "exercise_induced_angina",
+      "oldpeak",
+      "slope",
+      "vessels_colored_by_flourosopy",
+      "thalassemia"
+    ],
+    "n_features": 13,
+    "model_file": "models/uci_best_model.pkl",
+    "model_type": "RandomForestClassifier",
+    "has_predict_proba": true,
+    "has_feature_importances_": true,
+    "n_features_in_": 13,
+    "feature_names_in_": null,
+    "scaler_mean_shape": [
+      13
+    ],
+    "scaler_scale_shape": [
+      13
+    ],
+    "scaler_var_shape": [
+      13
+    ],
+    "encoders_keys": [
+      "sex",
+      "chest_pain_type",
+      "fasting_blood_sugar",
+      "rest_ecg",
+      "exercise_induced_angina",
+      "slope",
+      "vessels_colored_by_flourosopy",
+      "thalassemia"
+    ],
+    "metadata": {
+      "dataset_name": "uci",
+      "model_name": "Random Forest",
+      "model_type": "RandomForestClassifier",
+      "metrics": {
+        "model_name": "Random Forest",
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0
+      },
+      "best_params": {
+        "max_depth": 20,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "n_estimators": 100
+      }
+    },
+    "data_file": "data/uci_heart.csv",
+    "data_shape": [
+      1025,
+      14
+    ],
+    "data_sample_head": [
+      {
+        "age": 52,
+        "sex": 1,
+        "chest_pain_type": 3,
+        "resting_blood_pressure": 125,
+        "cholestoral": 212,
+        "fasting_blood_sugar": 1,
+        "rest_ecg": 2,
+        "Max_heart_rate": 168,
+        "exercise_induced_angina": 0,
+        "oldpeak": 1.0,
+        "slope": 0,
+        "vessels_colored_by_flourosopy": 3,
+        "thalassemia": 3
+      },
+      {
+        "age": 53,
+        "sex": 1,
+        "chest_pain_type": 3,
+        "resting_blood_pressure": 140,
+        "cholestoral": 203,
+        "fasting_blood_sugar": 0,
+        "rest_ecg": 1,
+        "Max_heart_rate": 155,
+        "exercise_induced_angina": 1,
+        "oldpeak": 3.1,
+        "slope": 2,
+        "vessels_colored_by_flourosopy": 4,
+        "thalassemia": 3
+      },
+      {
+        "age": 70,
+        "sex": 1,
+        "chest_pain_type": 3,
+        "resting_blood_pressure": 145,
+        "cholestoral": 174,
+        "fasting_blood_sugar": 1,
+        "rest_ecg": 2,
+        "Max_heart_rate": 125,
+        "exercise_induced_angina": 1,
+        "oldpeak": 2.6,
+        "slope": 2,
+        "vessels_colored_by_flourosopy": 4,
+        "thalassemia": 3
+      }
+    ],
+    "dummy_input": {
+      "age": 54.614634146341466,
+      "sex": 0.6951219512195121,
+      "chest_pain_type": 2.1621951219512194,
+      "resting_blood_pressure": 131.9219512195122,
+      "cholestoral": 246.98658536585367,
+      "fasting_blood_sugar": 0.8463414634146341,
+      "rest_ecg": 1.4780487804878049,
+      "Max_heart_rate": 149.41463414634146,
+      "exercise_induced_angina": 0.3402439024390244,
+      "oldpeak": 1.0663414634146342,
+      "slope": 0.6268292682926829,
+      "vessels_colored_by_flourosopy": 3.020731707317073,
+      "thalassemia": 1.3353658536585367
+    },
+    "applied_scaler_to_dummy": true,
+    "dummy_prediction": {
+      "pred": [
+        0
+      ],
+      "proba": [
+        [
+          0.6,
+          0.4
+        ]
+      ]
+    },
+    "shap_present": true,
+    "shap_background_shape": [
+      100,
+      13
+    ],
+    "used_custom_modelexplainer": true,
+    "shap_values_shape": [
+      1,
+      2
+    ],
+    "ui_suggestions": [
+      {
+        "feature": "age",
+        "is_categorical": false,
+        "example_values": null,
+        "range": {
+          "min": 29.0,
+          "max": 77.0,
+          "median": 55.0
+        }
+      },
+      {
+        "feature": "sex",
+        "is_categorical": true,
+        "example_values": [
+          0.0,
+          1.0
+        ],
+        "range": {
+          "min": 0.0,
+          "max": 1.0,
+          "median": 1.0
+        }
+      },
+      {
+        "feature": "chest_pain_type",
+        "is_categorical": true,
+        "example_values": [
+          0.0,
+          1.0,
+          2.0,
+          3.0
+        ],
+        "range": {
+          "min": 0.0,
+          "max": 3.0,
+          "median": 3.0
+        }
+      },
+      {
+        "feature": "resting_blood_pressure",
+        "is_categorical": false,
+        "example_values": null,
+        "range": {
+          "min": 94.0,
+          "max": 200.0,
+          "median": 130.0
+        }
+      },
+      {
+        "feature": "cholestoral",
+        "is_categorical": false,
+        "example_values": null,
+        "range": {
+          "min": 126.0,
+          "max": 564.0,
+          "median": 240.5
+        }
+      },
+      {
+        "feature": "fasting_blood_sugar",
+        "is_categorical": true,
+        "example_values": [
+          0.0,
+          1.0
+        ],
+        "range": {
+          "min": 0.0,
+          "max": 1.0,
+          "median": 1.0
+        }
+      },
+      {
+        "feature": "rest_ecg",
+        "is_categorical": true,
+        "example_values": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "range": {
+          "min": 0.0,
+          "max": 2.0,
+          "median": 1.0
+        }
+      },
+      {
+        "feature": "Max_heart_rate",
+        "is_categorical": false,
+        "example_values": null,
+        "range": {
+          "min": 88.0,
+          "max": 202.0,
+          "median": 152.0
+        }
+      },
+      {
+        "feature": "exercise_induced_angina",
+        "is_categorical": true,
+        "example_values": [
+          0.0,
+          1.0
+        ],
+        "range": {
+          "min": 0.0,
+          "max": 1.0,
+          "median": 0.0
+        }
+      },
+      {
+        "feature": "oldpeak",
+        "is_categorical": false,
+        "example_values": null,
+        "range": {
+          "min": 0.0,
+          "max": 6.2,
+          "median": 0.8
+        }
+      },
+      {
+        "feature": "slope",
+        "is_categorical": true,
+        "example_values": [
+          0.0,
+          1.0,
+          2.0
+        ],
+        "range": {
+          "min": 0.0,
+          "max": 2.0,
+          "median": 1.0
+        }
+      },
+      {
+        "feature": "vessels_colored_by_flourosopy",
+        "is_categorical": true,
+        "example_values": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0
+        ],
+        "range": {
+          "min": 0.0,
+          "max": 4.0,
+          "median": 4.0
+        }
+      },
+      {
+        "feature": "thalassemia",
+        "is_categorical": true,
+        "example_values": [
+          0.0,
+          1.0,
+          2.0,
+          3.0
+        ],
+        "range": {
+          "min": 0.0,
+          "max": 3.0,
+          "median": 0.0
+        }
+      }
+    ]
+  }
+}
